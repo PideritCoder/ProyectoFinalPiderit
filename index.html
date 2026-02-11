@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proyecto Final - Ecommerce</title>
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Librería externa para reemplazar alert/prompt/confirm -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header class="header">
+    <h1 class="title">Ecommerce JS</h1>
+
+    <div class="header-actions">
+      <input id="searchInput" class="input" type="search" placeholder="Buscar producto..." />
+      <button id="openCartBtn" class="btn btn-primary">
+        Carrito <span id="cartCount" class="badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2 class="subtitle">Productos</h2>
+      <div id="productsGrid" class="grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2 class="subtitle">Estado</h2>
+      <div id="statusBox" class="status">Cargando productos…</div>
+    </section>
+
+    <!-- Carrito (se muestra/oculta desde JS) -->
+    <aside id="cartDrawer" class="drawer drawer-hidden" aria-hidden="true">
+      <div class="drawer-header">
+        <h2 class="subtitle">Tu carrito</h2>
+        <button id="closeCartBtn" class="btn btn-ghost">Cerrar</button>
+      </div>
+
+      <div id="cartList" class="cart-list"></div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+
+        <button id="checkoutBtn" class="btn btn-success">Finalizar compra</button>
+        <button id="clearCartBtn" class="btn btn-danger">Vaciar carrito</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/app.js"></script>
+
+  <footer class="footer">
+    Proyecto desarrollado por Ignacio Benjamín Piderit Guerrero
+  </footer>
+
+</body>
+</html>

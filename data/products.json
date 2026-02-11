@@ -1,0 +1,37 @@
+[
+  {
+    "id": 101,
+    "name": "Zapatillas Urban Pro",
+    "description": "Diseño urbano, comodidad para uso diario.",
+    "price": 29990,
+    "stock": 12
+  },
+  {
+    "id": 102,
+    "name": "Zapatillas Running Flex",
+    "description": "Ligeras y respirables para correr o caminar.",
+    "price": 34990,
+    "stock": 10
+  },
+  {
+    "id": 103,
+    "name": "Zapatillas Skate Grip",
+    "description": "Suela con gran agarre y refuerzos.",
+    "price": 37990,
+    "stock": 8
+  },
+  {
+    "id": 104,
+    "name": "Zapatillas Classic Retro",
+    "description": "Estilo clásico, combinan con todo.",
+    "price": 27990,
+    "stock": 15
+  },
+  {
+    "id": 105,
+    "name": "Zapatillas Trail Terra",
+    "description": "Pensadas para terreno irregular, buen soporte.",
+    "price": 42990,
+    "stock": 6
+  }
+]
